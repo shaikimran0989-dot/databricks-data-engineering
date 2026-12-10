@@ -1,0 +1,7 @@
+{
+  "environment": "dev",
+  "catalog": "retail",
+  "bronze_schema": "bronze",
+  "silver_schema": "silver",
+  "gold_schema": "gold"
+}
